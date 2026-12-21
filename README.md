@@ -24,3 +24,4 @@ mimifuwaccさんが[電通大生のためのマッチングアプリを開発](h
 - [筑波大生特化マッチングアプリ](https://itf-matching.colk-tech.workers.dev/) - Colk-tech
 - [外大生専用マッチングアプリ](https://tufsmatching.created.app/) - KuneKune_TUFS
 - [電大マッチ](https://dendaimatch.vercel.app/) - なすおぢ
+- [ReMynd](https://remyndai.com) - MacとAIエージェントにローカル写真記憶を提供するmacOSデスクトップアプリ。アクティブウィンドウを記録し、Mac上でローカル音声文字起こしを実行。デフォルトでお使いのコンピュータに保存されます。
